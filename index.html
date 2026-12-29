@@ -392,83 +392,208 @@
 <!-- section 3 -->
  
 
-<section>
-    <div class="container mt-5">
-        <div class="row campus1">
-            <h2 class="sec3-heading text-center">Universities We Serve</h2>
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-               <img src="assests/images/joy.jpeg" alt="" class="img-fluid"  >
-               <div  class="campus">
-                <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" > Joy University</button>
-               </div>
-            </div>
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/karpagam.jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" >⁠karpagam University</button>
-                   </div>
-            </div>
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/sanveetha.jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" >⁠Saveetha University</button>
-                   </div>
-            </div>
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.27 (2).jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" >⁠Marwadi University</button>
-                   </div>
-            </div>
+ 
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.27 (3).jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" >⁠Sapthagiri University</button>
-                   </div>
-            </div>
+  <style>
+    .universities-section {
+      background-color: #f4f8fc;
+      padding: 60px 0;
+    }
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28.jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" >⁠AVIT</button>
-                   </div>
-            </div>
+    .sec3-heading {
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 40px;
+    }
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28 (1).jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" > Veltech University </button>
-                   </div>
-            </div>
+    /* Card Container */
+    .campus-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 260px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+    }
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28 (2).jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" > MGR University </button>
-                   </div>
-            </div>
+    .campus-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(0, 140, 255, 0.18);
+    }
 
+    /* Image & Zoom Effect */
+    .campus-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.29.jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" > Prathyusha University </button>
-                   </div>
-            </div>
+    .campus-card:hover img {
+      transform: scale(1.08);
+    }
 
+    /* Bottom Gradient Overlay for Readability */
+    .campus-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(7, 19, 41, 0.85) 0%,
+        rgba(7, 19, 41, 0.25) 50%,
+        transparent 100%
+      );
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 20px;
+      transition: background 0.35s ease;
+    }
 
-            <div class="col-lg-4 col-sm-12 col-md-4 mb-5">
-                <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.29 (1).jpeg" alt="" class="img-fluid">
-                <div  class="campus">
-                    <button type="button" class="btn btn-primary btn-lg text-dark" style="background-color: white; border-radius: 20px;" > Hindustan University </button>
-                   </div>
-            </div>
+    .campus-card:hover .campus-overlay {
+      background: linear-gradient(
+        to top,
+        rgba(7, 19, 41, 0.92) 0%,
+        rgba(0, 140, 255, 0.25) 60%,
+        transparent 100%
+      );
+    }
 
+    /* Pill Button Styling */
+    .campus-btn {
+      background-color: #ffffff;
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 10px 24px;
+      border-radius: 50px;
+      border: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease;
+    }
 
+    .campus-card:hover .campus-btn {
+      background-color: #008cff;
+      color: #ffffff;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+<section class="universities-section">
+  <div class="container">
+    <h2 class="sec3-heading text-center">Universities We Serve</h2>
+    
+    <div class="row justify-content-center g-4 campus1">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/joy.jpeg" alt="Joy University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Joy University</button>
+          </div>
         </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/karpagam.jpeg" alt="Karpagam University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Karpagam University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/sanveetha.jpeg" alt="Saveetha University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Saveetha University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.27 (2).jpeg" alt="Marwadi University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Marwadi University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.27 (3).jpeg" alt="Sapthagiri University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Sapthagiri University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28.jpeg" alt="AVIT">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">AVIT</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28 (1).jpeg" alt="Veltech University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Veltech University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.28 (2).jpeg" alt="MGR University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">MGR University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.29.jpeg" alt="Prathyusha University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Prathyusha University</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="campus-card">
+          <img src="assests/images/WhatsApp Image 2026-12-28 at 13.27.29 (1).jpeg" alt="Hindustan University">
+          <div class="campus-overlay">
+            <button type="button" class="campus-btn">Hindustan University</button>
+          </div>
+        </div>
+      </div>
+
     </div>
+  </div>
 </section>
+
+ 
+
 
 
 </section>
