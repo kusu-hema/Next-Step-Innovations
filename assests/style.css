@@ -200,7 +200,8 @@
     line-height: 46px;
     letter-spacing: 0em;
     text-align: center;
-    color: #1F803E;
+    color: #033685;
+
 
 }
 
@@ -229,7 +230,7 @@
     line-height: 46px;
     letter-spacing: 0em;
     text-align: left;
-    color: #1F803E;
+    color:#0C0531;
 }
 
 .secng-heading {
@@ -261,7 +262,7 @@
     padding: 11.22px, 24.74px, 11.22px, 24.74px;
     border-radius: 28.81px;
     gap: 16.13px;
-    background-color: #1F803E;
+    background-color: #0C0531;
     color: white;
     border-width: 0px;
 
@@ -698,7 +699,9 @@ color:#007574;
     bottom: 20px;
     right: 20px;
     padding: 10px 20px;
-    background-color: #1f803ece;
+    /* background-color: #1f803ece; */
+    background-color: #0C0531;
+    /* border: 1px white; */
     color: #FFF88D;
     border: none;
     border-radius:50%;
